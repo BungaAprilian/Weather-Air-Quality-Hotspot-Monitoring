@@ -1,0 +1,942 @@
+[
+{
+"id_kota": 1,
+"kode_wilayah": "11.71",
+"kota": "Banda Aceh",
+"provinsi": "Aceh",
+"pulau": "Sumatera",
+"lintang": 5.55,
+"bujur": 95.3178,
+"penduduk": 265310
+},
+{
+"id_kota": 2,
+"kode_wilayah": "11.72",
+"kota": "Sabang",
+"provinsi": "Aceh",
+"pulau": "Sumatera",
+"lintang": 5.8927,
+"bujur": 95.3211,
+"penduduk": 42793
+},
+{
+"id_kota": 3,
+"kode_wilayah": "11.73",
+"kota": "Lhokseumawe",
+"provinsi": "Aceh",
+"pulau": "Sumatera",
+"lintang": 5.1794,
+"bujur": 97.1489,
+"penduduk": 198705
+},
+{
+"id_kota": 4,
+"kode_wilayah": "11.74",
+"kota": "Langsa",
+"provinsi": "Aceh",
+"pulau": "Sumatera",
+"lintang": 4.4695,
+"bujur": 97.9664,
+"penduduk": 183914
+},
+{
+"id_kota": 5,
+"kode_wilayah": "11.75",
+"kota": "Subulussalam",
+"provinsi": "Aceh",
+"pulau": "Sumatera",
+"lintang": 2.6708,
+"bujur": 97.993,
+"penduduk": 107185
+},
+{
+"id_kota": 6,
+"kode_wilayah": "12.71",
+"kota": "Medan",
+"provinsi": "Sumatera Utara",
+"pulau": "Sumatera",
+"lintang": 3.5902,
+"bujur": 98.675,
+"penduduk": 2546452
+},
+{
+"id_kota": 7,
+"kode_wilayah": "12.72",
+"kota": "Pematangsiantar",
+"provinsi": "Sumatera Utara",
+"pulau": "Sumatera",
+"lintang": 2.9565,
+"bujur": 99.0618,
+"penduduk": 279772
+},
+{
+"id_kota": 8,
+"kode_wilayah": "12.73",
+"kota": "Sibolga",
+"provinsi": "Sumatera Utara",
+"pulau": "Sumatera",
+"lintang": 1.746,
+"bujur": 98.7756,
+"penduduk": 100282
+},
+{
+"id_kota": 9,
+"kode_wilayah": "12.74",
+"kota": "Tanjungbalai",
+"provinsi": "Sumatera Utara",
+"pulau": "Sumatera",
+"lintang": 2.9478,
+"bujur": 99.7667,
+"penduduk": 187939
+},
+{
+"id_kota": 10,
+"kode_wilayah": "12.75",
+"kota": "Binjai",
+"provinsi": "Sumatera Utara",
+"pulau": "Sumatera",
+"lintang": 3.603,
+"bujur": 98.4832,
+"penduduk": 315609
+},
+{
+"id_kota": 11,
+"kode_wilayah": "12.76",
+"kota": "Tebing Tinggi",
+"provinsi": "Sumatera Utara",
+"pulau": "Sumatera",
+"lintang": 3.3276,
+"bujur": 99.1663,
+"penduduk": 184064
+},
+{
+"id_kota": 12,
+"kode_wilayah": "12.77",
+"kota": "Padang Sidempuan",
+"provinsi": "Sumatera Utara",
+"pulau": "Sumatera",
+"lintang": 1.3776,
+"bujur": 99.2714,
+"penduduk": 231982
+},
+{
+"id_kota": 13,
+"kode_wilayah": "12.78",
+"kota": "Gunungsitoli",
+"provinsi": "Sumatera Utara",
+"pulau": "Sumatera",
+"lintang": 1.2826,
+"bujur": 97.6135,
+"penduduk": 138297
+},
+{
+"id_kota": 14,
+"kode_wilayah": "13.71",
+"kota": "Padang",
+"provinsi": "Sumatera Barat",
+"pulau": "Sumatera",
+"lintang": -0.8759,
+"bujur": 100.3873,
+"penduduk": 946982
+},
+{
+"id_kota": 15,
+"kode_wilayah": "13.72",
+"kota": "Solok",
+"provinsi": "Sumatera Barat",
+"pulau": "Sumatera",
+"lintang": -0.7995,
+"bujur": 100.6528,
+"penduduk": 85553
+},
+{
+"id_kota": 16,
+"kode_wilayah": "13.73",
+"kota": "Sawahlunto",
+"provinsi": "Sumatera Barat",
+"pulau": "Sumatera",
+"lintang": -0.675,
+"bujur": 100.7675,
+"penduduk": 68559
+},
+{
+"id_kota": 17,
+"kode_wilayah": "13.74",
+"kota": "Padang Panjang",
+"provinsi": "Sumatera Barat",
+"pulau": "Sumatera",
+"lintang": -0.4621,
+"bujur": 100.3904,
+"penduduk": 63895
+},
+{
+"id_kota": 18,
+"kode_wilayah": "13.75",
+"kota": "Bukittinggi",
+"provinsi": "Sumatera Barat",
+"pulau": "Sumatera",
+"lintang": -0.2855,
+"bujur": 100.3678,
+"penduduk": 141804
+},
+{
+"id_kota": 19,
+"kode_wilayah": "13.76",
+"kota": "Payakumbuh",
+"provinsi": "Sumatera Barat",
+"pulau": "Sumatera",
+"lintang": -0.2225,
+"bujur": 100.632,
+"penduduk": 149077
+},
+{
+"id_kota": 20,
+"kode_wilayah": "13.77",
+"kota": "Pariaman",
+"provinsi": "Sumatera Barat",
+"pulau": "Sumatera",
+"lintang": -0.629,
+"bujur": 100.1377,
+"penduduk": 103835
+},
+{
+"id_kota": 21,
+"kode_wilayah": "14.71",
+"kota": "Pekanbaru",
+"provinsi": "Riau",
+"pulau": "Sumatera",
+"lintang": 0.5134,
+"bujur": 101.447,
+"penduduk": 1167599
+},
+{
+"id_kota": 22,
+"kode_wilayah": "14.72",
+"kota": "Dumai",
+"provinsi": "Riau",
+"pulau": "Sumatera",
+"lintang": 1.6054,
+"bujur": 101.3917,
+"penduduk": 355256
+},
+{
+"id_kota": 23,
+"kode_wilayah": "15.71",
+"kota": "Jambi",
+"provinsi": "Jambi",
+"pulau": "Sumatera",
+"lintang": -1.6305,
+"bujur": 103.6073,
+"penduduk": 649656
+},
+{
+"id_kota": 24,
+"kode_wilayah": "15.72",
+"kota": "Sungai Penuh",
+"provinsi": "Jambi",
+"pulau": "Sumatera",
+"lintang": -2.0709,
+"bujur": 101.3961,
+"penduduk": 102224
+},
+{
+"id_kota": 25,
+"kode_wilayah": "16.71",
+"kota": "Palembang",
+"provinsi": "Sumatera Selatan",
+"pulau": "Sumatera",
+"lintang": -2.991,
+"bujur": 104.7568,
+"penduduk": 1801367
+},
+{
+"id_kota": 26,
+"kode_wilayah": "16.72",
+"kota": "Pagar Alam",
+"provinsi": "Sumatera Selatan",
+"pulau": "Sumatera",
+"lintang": -4.0393,
+"bujur": 103.197,
+"penduduk": 153271
+},
+{
+"id_kota": 27,
+"kode_wilayah": "16.73",
+"kota": "Lubuklinggau",
+"provinsi": "Sumatera Selatan",
+"pulau": "Sumatera",
+"lintang": -3.3258,
+"bujur": 102.8254,
+"penduduk": 247550
+},
+{
+"id_kota": 28,
+"kode_wilayah": "16.74",
+"kota": "Prabumulih",
+"provinsi": "Sumatera Selatan",
+"pulau": "Sumatera",
+"lintang": -3.3689,
+"bujur": 104.3084,
+"penduduk": 213523
+},
+{
+"id_kota": 29,
+"kode_wilayah": "17.71",
+"kota": "Bengkulu",
+"provinsi": "Bengkulu",
+"pulau": "Sumatera",
+"lintang": -3.7928,
+"bujur": 102.2608,
+"penduduk": 400533
+},
+{
+"id_kota": 30,
+"kode_wilayah": "18.71",
+"kota": "Bandar Lampung",
+"provinsi": "Lampung",
+"pulau": "Sumatera",
+"lintang": -5.4296,
+"bujur": 105.2626,
+"penduduk": 1077664
+},
+{
+"id_kota": 31,
+"kode_wilayah": "18.72",
+"kota": "Metro",
+"provinsi": "Lampung",
+"pulau": "Sumatera",
+"lintang": -5.1137,
+"bujur": 105.3069,
+"penduduk": 182293
+},
+{
+"id_kota": 32,
+"kode_wilayah": "19.71",
+"kota": "Pangkalpinang",
+"provinsi": "Kep. Bangka Belitung",
+"pulau": "Sumatera",
+"lintang": -2.141,
+"bujur": 106.1159,
+"penduduk": 242285
+},
+{
+"id_kota": 33,
+"kode_wilayah": "21.71",
+"kota": "Batam",
+"provinsi": "Kepulauan Riau",
+"pulau": "Sumatera",
+"lintang": 1.1287,
+"bujur": 104.0553,
+"penduduk": 1342038
+},
+{
+"id_kota": 34,
+"kode_wilayah": "21.72",
+"kota": "Tanjungpinang",
+"provinsi": "Kepulauan Riau",
+"pulau": "Sumatera",
+"lintang": 0.9653,
+"bujur": 104.441,
+"penduduk": 239216
+},
+{
+"id_kota": 35,
+"kode_wilayah": "31",
+"kota": "Jakarta",
+"provinsi": "DKI Jakarta",
+"pulau": "Jawa",
+"lintang": -6.1946,
+"bujur": 106.8463,
+"penduduk": 11007882
+},
+{
+"id_kota": 36,
+"kode_wilayah": "32.71",
+"kota": "Bogor",
+"provinsi": "Jawa Barat",
+"pulau": "Jawa",
+"lintang": -6.5951,
+"bujur": 106.7941,
+"penduduk": 1144108
+},
+{
+"id_kota": 37,
+"kode_wilayah": "32.72",
+"kota": "Sukabumi",
+"provinsi": "Jawa Barat",
+"pulau": "Jawa",
+"lintang": -6.9176,
+"bujur": 106.9319,
+"penduduk": 370096
+},
+{
+"id_kota": 38,
+"kode_wilayah": "32.73",
+"kota": "Bandung",
+"provinsi": "Jawa Barat",
+"pulau": "Jawa",
+"lintang": -6.9107,
+"bujur": 107.6099,
+"penduduk": 2591763
+},
+{
+"id_kota": 39,
+"kode_wilayah": "32.74",
+"kota": "Cirebon",
+"provinsi": "Jawa Barat",
+"pulau": "Jawa",
+"lintang": -6.7067,
+"bujur": 108.5582,
+"penduduk": 356629
+},
+{
+"id_kota": 40,
+"kode_wilayah": "32.75",
+"kota": "Bekasi",
+"provinsi": "Jawa Barat",
+"pulau": "Jawa",
+"lintang": -6.236,
+"bujur": 106.9942,
+"penduduk": 2572209
+},
+{
+"id_kota": 41,
+"kode_wilayah": "32.76",
+"kota": "Depok",
+"provinsi": "Jawa Barat",
+"pulau": "Jawa",
+"lintang": -6.3942,
+"bujur": 106.8227,
+"penduduk": 2010912
+},
+{
+"id_kota": 42,
+"kode_wilayah": "32.77",
+"kota": "Cimahi",
+"provinsi": "Jawa Barat",
+"pulau": "Jawa",
+"lintang": -6.8708,
+"bujur": 107.5552,
+"penduduk": 581994
+},
+{
+"id_kota": 43,
+"kode_wilayah": "32.78",
+"kota": "Tasikmalaya",
+"provinsi": "Jawa Barat",
+"pulau": "Jawa",
+"lintang": -7.3161,
+"bujur": 108.197,
+"penduduk": 770839
+},
+{
+"id_kota": 44,
+"kode_wilayah": "32.79",
+"kota": "Banjar",
+"provinsi": "Jawa Barat",
+"pulau": "Jawa",
+"lintang": -7.3622,
+"bujur": 108.5596,
+"penduduk": 209317
+},
+{
+"id_kota": 45,
+"kode_wilayah": "33.71",
+"kota": "Magelang",
+"provinsi": "Jawa Tengah",
+"pulau": "Jawa",
+"lintang": -7.5037,
+"bujur": 110.2215,
+"penduduk": 128709
+},
+{
+"id_kota": 46,
+"kode_wilayah": "33.72",
+"kota": "Surakarta",
+"provinsi": "Jawa Tengah",
+"pulau": "Jawa",
+"lintang": -7.5693,
+"bujur": 110.8295,
+"penduduk": 589242
+},
+{
+"id_kota": 47,
+"kode_wilayah": "33.73",
+"kota": "Salatiga",
+"provinsi": "Jawa Tengah",
+"pulau": "Jawa",
+"lintang": -7.3304,
+"bujur": 110.5008,
+"penduduk": 198971
+},
+{
+"id_kota": 48,
+"kode_wilayah": "33.74",
+"kota": "Semarang",
+"provinsi": "Jawa Tengah",
+"pulau": "Jawa",
+"lintang": -6.9817,
+"bujur": 110.4122,
+"penduduk": 1702379
+},
+{
+"id_kota": 49,
+"kode_wilayah": "33.75",
+"kota": "Pekalongan",
+"provinsi": "Jawa Tengah",
+"pulau": "Jawa",
+"lintang": -6.8969,
+"bujur": 109.6621,
+"penduduk": 318221
+},
+{
+"id_kota": 50,
+"kode_wilayah": "33.76",
+"kota": "Tegal",
+"provinsi": "Jawa Tengah",
+"pulau": "Jawa",
+"lintang": -6.8704,
+"bujur": 109.1374,
+"penduduk": 294477
+},
+{
+"id_kota": 51,
+"kode_wilayah": "34.71",
+"kota": "Yogyakarta",
+"provinsi": "DI Yogyakarta",
+"pulau": "Jawa",
+"lintang": -7.7999,
+"bujur": 110.3914,
+"penduduk": 415605
+},
+{
+"id_kota": 52,
+"kode_wilayah": "35.71",
+"kota": "Kediri",
+"provinsi": "Jawa Timur",
+"pulau": "Jawa",
+"lintang": -7.8122,
+"bujur": 112.0143,
+"penduduk": 301424
+},
+{
+"id_kota": 53,
+"kode_wilayah": "35.72",
+"kota": "Blitar",
+"provinsi": "Jawa Timur",
+"pulau": "Jawa",
+"lintang": -8.0992,
+"bujur": 112.1646,
+"penduduk": 161204
+},
+{
+"id_kota": 54,
+"kode_wilayah": "35.73",
+"kota": "Malang",
+"provinsi": "Jawa Timur",
+"pulau": "Jawa",
+"lintang": -7.9778,
+"bujur": 112.6338,
+"penduduk": 889359
+},
+{
+"id_kota": 55,
+"kode_wilayah": "35.74",
+"kota": "Probolinggo",
+"provinsi": "Jawa Timur",
+"pulau": "Jawa",
+"lintang": -7.7537,
+"bujur": 113.2142,
+"penduduk": 243746
+},
+{
+"id_kota": 56,
+"kode_wilayah": "35.75",
+"kota": "Pasuruan",
+"provinsi": "Jawa Timur",
+"pulau": "Jawa",
+"lintang": -7.6474,
+"bujur": 112.9086,
+"penduduk": 213469
+},
+{
+"id_kota": 57,
+"kode_wilayah": "35.76",
+"kota": "Mojokerto",
+"provinsi": "Jawa Timur",
+"pulau": "Jawa",
+"lintang": -7.4628,
+"bujur": 112.4334,
+"penduduk": 142272
+},
+{
+"id_kota": 58,
+"kode_wilayah": "35.77",
+"kota": "Madiun",
+"provinsi": "Jawa Timur",
+"pulau": "Jawa",
+"lintang": -7.6244,
+"bujur": 111.5206,
+"penduduk": 201733
+},
+{
+"id_kota": 59,
+"kode_wilayah": "35.78",
+"kota": "Surabaya",
+"provinsi": "Jawa Timur",
+"pulau": "Jawa",
+"lintang": -7.2589,
+"bujur": 112.747,
+"penduduk": 3018022
+},
+{
+"id_kota": 60,
+"kode_wilayah": "35.79",
+"kota": "Batu",
+"provinsi": "Jawa Timur",
+"pulau": "Jawa",
+"lintang": -7.8625,
+"bujur": 112.5134,
+"penduduk": 225408
+},
+{
+"id_kota": 61,
+"kode_wilayah": "36.71",
+"kota": "Tangerang",
+"provinsi": "Banten",
+"pulau": "Jawa",
+"lintang": -6.1644,
+"bujur": 106.6411,
+"penduduk": 1957349
+},
+{
+"id_kota": 62,
+"kode_wilayah": "36.72",
+"kota": "Cilegon",
+"provinsi": "Banten",
+"pulau": "Jawa",
+"lintang": -6.0098,
+"bujur": 106.0421,
+"penduduk": 480378
+},
+{
+"id_kota": 63,
+"kode_wilayah": "36.73",
+"kota": "Serang",
+"provinsi": "Banten",
+"pulau": "Jawa",
+"lintang": -6.1197,
+"bujur": 106.1735,
+"penduduk": 759929
+},
+{
+"id_kota": 64,
+"kode_wilayah": "36.74",
+"kota": "Tangerang Selatan",
+"provinsi": "Banten",
+"pulau": "Jawa",
+"lintang": -6.3216,
+"bujur": 106.7077,
+"penduduk": 1463607
+},
+{
+"id_kota": 65,
+"kode_wilayah": "51.71",
+"kota": "Denpasar",
+"provinsi": "Bali",
+"pulau": "Bali & Nusa Tenggara",
+"lintang": -8.6545,
+"bujur": 115.2165,
+"penduduk": 673270
+},
+{
+"id_kota": 66,
+"kode_wilayah": "52.71",
+"kota": "Mataram",
+"provinsi": "Nusa Tenggara Barat",
+"pulau": "Bali & Nusa Tenggara",
+"lintang": -8.5827,
+"bujur": 116.1081,
+"penduduk": 461936
+},
+{
+"id_kota": 67,
+"kode_wilayah": "52.72",
+"kota": "Bima",
+"provinsi": "Nusa Tenggara Barat",
+"pulau": "Bali & Nusa Tenggara",
+"lintang": -8.4617,
+"bujur": 118.7487,
+"penduduk": 165113
+},
+{
+"id_kota": 68,
+"kode_wilayah": "53.71",
+"kota": "Kupang",
+"provinsi": "Nusa Tenggara Timur",
+"pulau": "Bali & Nusa Tenggara",
+"lintang": -10.1539,
+"bujur": 123.6194,
+"penduduk": 404120
+},
+{
+"id_kota": 69,
+"kode_wilayah": "61.71",
+"kota": "Pontianak",
+"provinsi": "Kalimantan Barat",
+"pulau": "Kalimantan",
+"lintang": -0.0221,
+"bujur": 109.3381,
+"penduduk": 687031
+},
+{
+"id_kota": 70,
+"kode_wilayah": "61.72",
+"kota": "Singkawang",
+"provinsi": "Kalimantan Barat",
+"pulau": "Kalimantan",
+"lintang": 0.9048,
+"bujur": 108.9774,
+"penduduk": 249954
+},
+{
+"id_kota": 71,
+"kode_wilayah": "62.71",
+"kota": "Palangka Raya",
+"provinsi": "Kalimantan Tengah",
+"pulau": "Kalimantan",
+"lintang": -2.174,
+"bujur": 113.8803,
+"penduduk": 315153
+},
+{
+"id_kota": 72,
+"kode_wilayah": "63.71",
+"kota": "Banjarmasin",
+"provinsi": "Kalimantan Selatan",
+"pulau": "Kalimantan",
+"lintang": -3.3275,
+"bujur": 114.589,
+"penduduk": 681693
+},
+{
+"id_kota": 73,
+"kode_wilayah": "63.72",
+"kota": "Banjarbaru",
+"provinsi": "Kalimantan Selatan",
+"pulau": "Kalimantan",
+"lintang": -3.4386,
+"bujur": 114.8311,
+"penduduk": 285546
+},
+{
+"id_kota": 74,
+"kode_wilayah": "64.71",
+"kota": "Balikpapan",
+"provinsi": "Kalimantan Timur",
+"pulau": "Kalimantan",
+"lintang": -1.2763,
+"bujur": 116.8278,
+"penduduk": 757418
+},
+{
+"id_kota": 75,
+"kode_wilayah": "64.72",
+"kota": "Samarinda",
+"provinsi": "Kalimantan Timur",
+"pulau": "Kalimantan",
+"lintang": -0.4914,
+"bujur": 117.146,
+"penduduk": 881225
+},
+{
+"id_kota": 76,
+"kode_wilayah": "64.74",
+"kota": "Bontang",
+"provinsi": "Kalimantan Timur",
+"pulau": "Kalimantan",
+"lintang": 0.0695,
+"bujur": 117.4442,
+"penduduk": 191811
+},
+{
+"id_kota": 77,
+"kode_wilayah": "65.71",
+"kota": "Tarakan",
+"provinsi": "Kalimantan Utara",
+"pulau": "Kalimantan",
+"lintang": 3.3137,
+"bujur": 117.6049,
+"penduduk": 255310
+},
+{
+"id_kota": 78,
+"kode_wilayah": "71.71",
+"kota": "Manado",
+"provinsi": "Sulawesi Utara",
+"pulau": "Sulawesi",
+"lintang": 1.4846,
+"bujur": 124.8491,
+"penduduk": 459409
+},
+{
+"id_kota": 79,
+"kode_wilayah": "71.72",
+"kota": "Bitung",
+"provinsi": "Sulawesi Utara",
+"pulau": "Sulawesi",
+"lintang": 1.4454,
+"bujur": 125.182,
+"penduduk": 216026
+},
+{
+"id_kota": 80,
+"kode_wilayah": "71.73",
+"kota": "Tomohon",
+"provinsi": "Sulawesi Utara",
+"pulau": "Sulawesi",
+"lintang": 1.3145,
+"bujur": 124.8274,
+"penduduk": 103812
+},
+{
+"id_kota": 81,
+"kode_wilayah": "71.74",
+"kota": "Kotamobagu",
+"provinsi": "Sulawesi Utara",
+"pulau": "Sulawesi",
+"lintang": 0.7435,
+"bujur": 124.3127,
+"penduduk": 121526
+},
+{
+"id_kota": 82,
+"kode_wilayah": "72.71",
+"kota": "Palu",
+"provinsi": "Sulawesi Tengah",
+"pulau": "Sulawesi",
+"lintang": -0.9,
+"bujur": 119.891,
+"penduduk": 395291
+},
+{
+"id_kota": 83,
+"kode_wilayah": "73.71",
+"kota": "Makassar",
+"provinsi": "Sulawesi Selatan",
+"pulau": "Sulawesi",
+"lintang": -5.1332,
+"bujur": 119.4078,
+"penduduk": 1482354
+},
+{
+"id_kota": 84,
+"kode_wilayah": "73.72",
+"kota": "Parepare",
+"provinsi": "Sulawesi Selatan",
+"pulau": "Sulawesi",
+"lintang": -4.0278,
+"bujur": 119.6333,
+"penduduk": 163314
+},
+{
+"id_kota": 85,
+"kode_wilayah": "73.73",
+"kota": "Palopo",
+"provinsi": "Sulawesi Selatan",
+"pulau": "Sulawesi",
+"lintang": -3.0084,
+"bujur": 120.2016,
+"penduduk": 182898
+},
+{
+"id_kota": 86,
+"kode_wilayah": "74.71",
+"kota": "Kendari",
+"provinsi": "Sulawesi Tenggara",
+"pulau": "Sulawesi",
+"lintang": -3.9729,
+"bujur": 122.5117,
+"penduduk": 366454
+},
+{
+"id_kota": 87,
+"kode_wilayah": "74.72",
+"kota": "Baubau",
+"provinsi": "Sulawesi Tenggara",
+"pulau": "Sulawesi",
+"lintang": -5.4851,
+"bujur": 122.5848,
+"penduduk": 163793
+},
+{
+"id_kota": 88,
+"kode_wilayah": "75.71",
+"kota": "Gorontalo",
+"provinsi": "Gorontalo",
+"pulau": "Sulawesi",
+"lintang": 0.5319,
+"bujur": 123.0595,
+"penduduk": 204360
+},
+{
+"id_kota": 89,
+"kode_wilayah": "81.71",
+"kota": "Ambon",
+"provinsi": "Maluku",
+"pulau": "Maluku",
+"lintang": -3.6943,
+"bujur": 128.1813,
+"penduduk": 359661
+},
+{
+"id_kota": 90,
+"kode_wilayah": "81.72",
+"kota": "Tual",
+"provinsi": "Maluku",
+"pulau": "Maluku",
+"lintang": -5.6347,
+"bujur": 132.7517,
+"penduduk": 90470
+},
+{
+"id_kota": 91,
+"kode_wilayah": "82.71",
+"kota": "Ternate",
+"provinsi": "Maluku Utara",
+"pulau": "Maluku",
+"lintang": 0.7858,
+"bujur": 127.3878,
+"penduduk": 210836
+},
+{
+"id_kota": 92,
+"kode_wilayah": "82.72",
+"kota": "Tidore Kepulauan",
+"provinsi": "Maluku Utara",
+"pulau": "Maluku",
+"lintang": 0.6716,
+"bujur": 127.4467,
+"penduduk": 121952
+},
+{
+"id_kota": 93,
+"kode_wilayah": "91.71",
+"kota": "Jayapura",
+"provinsi": "Papua",
+"pulau": "Papua",
+"lintang": -2.5626,
+"bujur": 140.6926,
+"penduduk": 404799
+},
+{
+"id_kota": 94,
+"kode_wilayah": "96.71",
+"kota": "Sorong",
+"provinsi": "Papua Barat Daya",
+"pulau": "Papua",
+"lintang": -0.8811,
+"bujur": 131.2876,
+"penduduk": 286028
+}
+]
