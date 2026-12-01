@@ -1,0 +1,42 @@
+/* ===== Dasar: tipografi, latar terang natural, kontrol umum ===== */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+html, body, .stApp, [data-testid="stAppViewContainer"] {
+  font-family: 'Inter', -apple-system, 'SF Pro Text', 'Segoe UI', sans-serif;
+  color: var(--ink);
+}
+.stApp {
+  background:
+    radial-gradient(1100px 560px at 90% -12%, rgba(164,195,162,.38), transparent 62%),
+    radial-gradient(900px 520px at -8% 6%, rgba(76,124,74,.10), transparent 58%),
+    var(--mist);
+}
+header[data-testid="stHeader"] { background: transparent; }
+#MainMenu, footer, [data-testid="stToolbar"] { visibility: hidden; }
+h1, h2, h3 { color: var(--forest); font-family: 'Inter', sans-serif; letter-spacing: -.03em; }
+p, label, [data-testid="stCaptionContainer"] { color: var(--ink); }
+[data-testid="stVerticalBlock"] { gap: .8rem; }
+
+/* tombol */
+.stButton > button, [data-testid="stDownloadButton"] button {
+  border-radius: 999px; font-weight: 600; min-height: 2.6rem;
+  transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.stButton > button[kind="primary"], .stButton > button[data-testid="stBaseButton-primary"] {
+  background: var(--forest); border-color: var(--forest); color: #fff;
+  box-shadow: 0 8px 20px -8px rgba(27,94,32,.55);
+}
+.stButton > button[kind="primary"]:hover, .stButton > button[data-testid="stBaseButton-primary"]:hover {
+  background: #14501a; border-color: #14501a; color: #fff; transform: translateY(-1px);
+}
+[data-testid="stSelectbox"] [data-baseweb="select"] > div {
+  border-radius: 12px; border-color: #C9D8C8; background: #fff;
+}
+:focus-visible { outline: 3px solid #D6A83D !important; outline-offset: 2px !important; }
+
+/* ikon bulat kecil */
+.badge { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: .72rem; font-weight: 700; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+}
