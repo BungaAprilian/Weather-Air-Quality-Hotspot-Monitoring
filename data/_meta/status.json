@@ -1,0 +1,108 @@
+{
+ "sumber": {
+  "kekeringan": {
+   "status": "ok",
+   "progres": "",
+   "pesan": "",
+   "terakhir_coba": "2026-11-28T17:44:32.240486",
+   "terakhir_sukses": "2026-11-28T17:46:10.286979",
+   "terisi_dari": "2025-11-30",
+   "terisi_sampai": "2026-11-25",
+   "baris_terakhir": 94,
+   "catatan": "1,128 baris; 107 kejadian",
+   "pembersihan": {
+    "baris_masuk": 1128,
+    "baris_keluar": 1128,
+    "duplikat": 0,
+    "tidak_valid": 0,
+    "di_luar_rentang": 0,
+    "diimputasi": 0
+   }
+  },
+  "lake": {
+   "status": "ok",
+   "pesan": "",
+   "terakhir_sukses": "2026-11-29T01:41:23.635931",
+   "catatan": "126,000 baris dari 4 database",
+   "baris": {
+    "kota": 94,
+    "udara": 34309,
+    "cuaca": 34310,
+    "titik_panas": 14692,
+    "hujan_harian": 42394,
+    "kejadian_kekeringan": 107,
+    "kekeringan_tahunan": 94,
+    "harian_kota": 34310,
+    "tahunan_kota": 94
+   }
+  },
+  "motherduck": {
+   "status": "ok",
+   "terakhir_sukses": "2026-11-29T01:41:48.323257",
+   "pesan": "",
+   "catatan": "database 'datmin_lake'"
+  },
+  "udara": {
+   "status": "ok",
+   "progres": "",
+   "pesan": "",
+   "terakhir_coba": "2026-11-29T01:41:00.037816",
+   "terakhir_sukses": "2026-11-29T01:41:11.717859",
+   "terisi_dari": "2025-11-30",
+   "terisi_sampai": "2026-11-29",
+   "baris_terakhir": 282,
+   "catatan": "282 baris",
+   "pembersihan": {
+    "baris_masuk": 282,
+    "baris_keluar": 282,
+    "duplikat": 0,
+    "tidak_valid": 0,
+    "di_luar_rentang": 0,
+    "diimputasi": 0
+   }
+  },
+  "cuaca": {
+   "status": "ok",
+   "progres": "",
+   "pesan": "",
+   "terakhir_coba": "2026-11-29T01:41:11.725910",
+   "terakhir_sukses": "2026-11-29T01:41:19.023167",
+   "terisi_dari": "2025-11-30",
+   "terisi_sampai": "2026-11-29",
+   "baris_terakhir": 376,
+   "catatan": "376 baris",
+   "pembersihan": {
+    "baris_masuk": 376,
+    "baris_keluar": 376,
+    "duplikat": 0,
+    "tidak_valid": 0,
+    "di_luar_rentang": 0,
+    "diimputasi": 0
+   }
+  },
+  "titik_panas": {
+   "status": "ok",
+   "progres": "",
+   "pesan": "",
+   "terakhir_coba": "2026-11-29T01:41:19.029252",
+   "terakhir_sukses": "2026-11-29T01:41:21.587721",
+   "terisi_dari": "2025-11-30",
+   "terisi_sampai": "2026-11-29",
+   "baris_terakhir": 0,
+   "catatan": "0 baris",
+   "pembersihan": {
+    "baris_masuk": 0,
+    "baris_keluar": 0,
+    "duplikat": 0,
+    "tidak_valid": 0,
+    "di_luar_rentang": 0,
+    "diimputasi": 0
+   }
+  }
+ },
+ "umum": {
+  "berjalan": false,
+  "selesai": "2026-11-29T01:41:48.378868",
+  "mulai": "2026-11-29T01:41:00.025951"
+ }
+}
